@@ -2,6 +2,12 @@
 
 All notable changes to this plugin are documented here.
 
+## [1.2.0] — 2026-03-08
+
+### Added
+
+- `office-hours` — YC-office-hours-style feedback skill (integrated from [gstack](https://github.com/garrytan/gstack)) that pressure-tests your startup across the problem, market, traction, and business model, and distills an overall read plus a prioritized list of what to focus on next
+
 ## [1.1.0] — 2026-03-07
 
 ### Added

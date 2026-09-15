@@ -1,8 +1,8 @@
 {
   "name": "pmf-skills",
   "displayName": "PMF Skills",
-  "version": "1.1.0",
-  "description": "Stop guessing. Start validating. 5-skill agent workflow for product-market fit discovery — hypothesis building, parallel market research, risk synthesis, assumption-level experiment design, and status tracking across 6 PMF dimensions.",
+  "version": "1.2.0",
+  "description": "Stop guessing. Start validating. 6-skill agent workflow for product-market fit discovery — hypothesis building, parallel market research, risk synthesis, assumption-level experiment design, status tracking, and office-hours feedback across 6 PMF dimensions.",
   "author": {
     "name": "George Nurijanian",
     "url": "https://github.com/gnurio"
